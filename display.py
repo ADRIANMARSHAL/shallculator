@@ -23,7 +23,7 @@ def _eval(node):
             return node.value
     if hasattr(ast, "Num") and isinstance(node, ast.Num):  # older fallback
         return node.n
-    raise ValueError("why are you gay")
+    raise ValueError("Why are you gay")
 
 def safe_eval(expr: str):
     parsed = ast.parse(expr, mode="eval")
